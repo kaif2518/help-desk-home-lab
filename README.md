@@ -8,7 +8,7 @@ A practice IT help desk built with osTicket on XAMPP (Windows), with a small net
 - Configured seven help topics, each with a department and priority
 - Resolved and closed five sample tickets: password reset, printer, network, internet and email OTP issues
 - Built a topology with a router, switch, server and client devices, and tested it with ping
-
+- Wrote a PowerShell script to back up the osTicket files and database
 ## Sample resolution: printer not working
 Restarted the print spooler, re-added the printer and confirmed with a successful test page.
 
